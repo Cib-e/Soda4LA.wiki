@@ -1,4 +1,4 @@
-Welcome to the sodaMidi wiki!
+Welcome to the soda4LA wiki!
 
 Load your data (csv only), select your timestamp column, add and customize tracks.
 Create music from your data!
